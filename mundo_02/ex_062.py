@@ -17,5 +17,4 @@ while mais != 0:
     print('PAUSA')
     mais = int(input('Quantos termos você quer mostrar a mais? '))
 print('Foram mostrados um total de {} termos.'.format(tot))
-ww
 
