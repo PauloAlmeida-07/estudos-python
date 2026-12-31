@@ -1,8 +1,10 @@
-# Estudos de Python 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Logo do Python" width="120" height="120" />
+  <h1>Estudos Python</h1>
+</div>
 
-Repositório dedicado aos meus estudos na linguagem Python.
+<p align="center">
+  Este repositório é dedicado aos meus estudos em Python e registra a minha evolução desde o início na linguagem.
+</p>
 
-## Progresso
-- [ ] **Mundo 1:** Fundamentos Básicos
-- [ ] **Mundo 2:** Estruturas Intermediárias
-- [ ] **Mundo 3:** Tópicos Avançados
+
