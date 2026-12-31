@@ -1,0 +1,15 @@
+#Faça um programa que leia um numero inteiro e mostre na tela sua tabuada.
+tabuada = int(input('Digite um número e veja su tabuada: '))
+
+print('#' * 15)
+print('{} X {:2} = {}'.format(tabuada, 1, tabuada * 1))
+print('{} X {:2} = {}'.format(tabuada, 2, tabuada * 2))
+print('{} X {:2} = {}'.format(tabuada, 3, tabuada * 3))
+print('{} X {:2} = {}'.format(tabuada, 4, tabuada * 4))
+print('{} X {:2} = {}'.format(tabuada, 5, tabuada * 5))
+print('{} X {:2} = {}'.format(tabuada, 6, tabuada * 6))
+print('{} X {:2} = {}'.format(tabuada, 7, tabuada * 7))
+print('{} X {:2} = {}'.format(tabuada, 8, tabuada * 8))
+print('{} X {:2} = {}'.format(tabuada, 9, tabuada * 9))
+print('{} X {:2} = {}'.format(tabuada, 10, tabuada * 10))
+print('#' * 15)

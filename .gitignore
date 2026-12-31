@@ -1,0 +1,22 @@
+# Python - Arquivos compilados e cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Configurações locais do VS Code
+.vscode/
+
+# Notebooks Jupyter (caso use arquivos .ipynb nos estudos)
+.ipynb_checkpoints/
+
+# Arquivos ocultos do sistema operacional (macOS e Windows)
+.DS_Store
+Thumbs.db
+
+# Variáveis de ambiente e segredos (chaves de API, senhas)
+.env
